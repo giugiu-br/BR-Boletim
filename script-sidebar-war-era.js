@@ -1,7 +1,19 @@
 // Banco de dados centralizado do Sidebar
 const weeklyEvents = [
+    
+    { date: "2026-11-29", type: "Internacional", tag: "[alliance]", text: '<a href="https://app.warera.io/alliance/6a9250a52d7987e3b737be2e" target="_blank" rel="noopener" style="color: var(--red);">M.I.L.F.</a> saiu: [uz]' },
+    
+    { date: "2026-11-28", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [ne] de [br]" },
+    { date: "2026-11-28", type: "Diplomacia", tag: "[money]", text: "Envio de 3000 para [cv] de [br]" },
+    
+    { date: "2026-11-27", type: "Diplomacia", tag: "[peace]", text: "Paz entre [br] e [gh]" },
+    { date: "2026-11-27", type: "Diplomacia", tag: "[war]", text: "[sr], [ml] e [sl] declarou guerra para [br]" },
 
-    { date: "2026-11-25", type: "Diplomacia", tag: "[war]", text: "[gh] declarou guerra para [br]" },
+    { date: "2026-11-26", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [py]" },
+    { date: "2026-11-26", type: "Diplomacia", tag: "[money]", text: "Envio de 3000 para [pt] de [br]" },
+
+    { date: "2026-11-25", type: "Diplomacia", tag: "[money]", text: "Envio de 300 para [br] de [mg]" },
+    { date: "2026-11-24", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [bz]" },
     { date: "2026-11-25", type: "Diplomacia", tag: "[war]", text: "[ng] declarou guerra para [br]" },
     { date: "2026-11-25", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [es] de [br]" },
     
@@ -31,7 +43,7 @@ const weeklyEvents = [
     { date: "2026-11-16", type: "Diplomacia", tag: "[war]", text: "[br] declarou guerra para [ml]" },
     { date: "2026-11-16", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [cv]" },
     { date: "2026-11-16", type: "Diplomacia", tag: "[money]", text: "Envio de 1600 para [br] de [na]" },
-    { date: "2026-11-16", type: "Internacional", tag: "[alliance]", text: '<a href="https://app.warera.io/alliance/6a9250a52d7987e3b737be2e" target="_blank" rel="noopener" style="color: var(--blue);">M.I.L.F.</a> saiu: [va]' },
+    { date: "2026-11-16", type: "Internacional", tag: "[noalliance]", text: '<a href="https://app.warera.io/alliance/6a9250a52d7987e3b737be2e" target="_blank" rel="noopener" style="color: var(--red);">M.I.L.F.</a> saiu: [va]' },
     { date: "2026-11-16", type: "Diplomacia", tag: "[money]", text: "Envio de 1500 para [td] de [br]" },
     { date: "2026-11-16", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br] e [ie]" },
     
