@@ -1,6 +1,11 @@
 // Banco de dados centralizado do Sidebar
 const weeklyEvents = [
 
+    { date: "2026-11-25", type: "Diplomacia", tag: "[war]", text: "[gh] declarou guerra para [br]" },
+    { date: "2026-11-25", type: "Diplomacia", tag: "[war]", text: "[ng] declarou guerra para [br]" },
+    { date: "2026-11-25", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [es] de [br]" },
+    
+    { date: "2026-11-24", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [py] de [br]" },
     { date: "2026-11-24", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [bz]" },
     { date: "2026-11-24", type: "Diplomacia", tag: "[peace]", text: "Paz entre [br] e [ml]" },
     
