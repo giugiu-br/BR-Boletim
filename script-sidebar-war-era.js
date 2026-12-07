@@ -1,5 +1,12 @@
 // Banco de dados centralizado do Sidebar
 const weeklyEvents = [
+
+    { date: "2026-12-03", type: "Diplomacia", tag: "[peace]", text: "Paz entre [br] e [ar]" },
+    { date: "2026-12-03", type: "Diplomacia", tag: "[money]", text: "Envio de 1500 para [br] de [es]" },
+    
+    { date: "2026-12-01", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br], [cd] e [cl]" },
+
+    { date: "2026-11-30", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [ne] de [br]" },
     
     { date: "2026-11-29", type: "Internacional", tag: "[alliance]", text: '<a href="https://app.warera.io/alliance/6a9250a52d7987e3b737be2e" target="_blank" rel="noopener" style="color: var(--red);">M.I.L.F.</a> saiu: [uz]' },
     
