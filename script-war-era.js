@@ -1,6 +1,8 @@
 // script-war-era.js
 
 const iconsDatabase = {
+
+    // Icons
     war:         { emoji: "🔥", color: "var(--red)" },
     peace:       { emoji: "🕊️", color: "var(--white)" },
     pact:        { emoji: "🛡️", color: "var(--green)" },
@@ -17,8 +19,14 @@ const iconsDatabase = {
     map:         { emoji: "🗺️", color: "var(--blue)" }
 };
 
+
+
 // Banco de dados global de 197 países
 const countriesDatabase = {
+    
+    // Alianças
+    meow:        {name: "MEOW", color: "var(--blue)", url: "https://app.warera.io/alliance/6a2966e8f0f195d344d5158c"},
+    
     // Americas
     ag: { name: "Antígua e Barbuda", color: "#000000", url: "" },
     ar: { name: "Argentina", color: "#6CACE4", url: "https://app.warera.io/country/6813b6d546e731854c7ac832" },
