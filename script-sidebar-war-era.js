@@ -1,6 +1,8 @@
 // Banco de dados centralizado do Sidebar
 const weeklyEvents = [
 
+    { date: "2026-12-13", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br], [cd], [ve], [cv], [ht] e [bz]" },
+
     { date: "2026-12-12", type: "Internacional", tag: "[alliance]", text:'[meow] saiu: [do]'},
     { date: "2026-12-12", type: "Internacional", tag: "[alliance]", text:'[meow] entrou: [br]'},
     { date: "2026-12-12", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br] e [rw]" },
