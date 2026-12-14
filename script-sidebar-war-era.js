@@ -1,6 +1,26 @@
 // Banco de dados centralizado do Sidebar
 const weeklyEvents = [
 
+    { date: "2026-12-12", type: "Internacional", tag: "[alliance]", text:'[meow] saiu: [do]'},
+    { date: "2026-12-12", type: "Internacional", tag: "[alliance]", text:'[meow] entrou: [br]'},
+    { date: "2026-12-12", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br] e [rw]" },
+
+    { date: "2026-12-11", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [rw]" },
+
+    { date: "2026-12-10", type: "Diplomacia", tag: "[peace]", text: "Paz entre [br] e [gw]" },
+    { date: "2026-12-10", type: "Diplomacia", tag: "[money]", text: "Envio de 1000 para [ru] de [br]" },
+    { date: "2026-12-10", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br] e [es]" },
+    { date: "2026-12-10", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br], [ge] e [py]" },
+
+    { date: "2026-12-09", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [ru]" },
+    { date: "2026-12-09", type: "Diplomacia", tag: "[money]", text: "Envio de 2000 para [ar] de [br]" },
+
+    { date: "2026-12-08", type: "Diplomacia", tag: "[money]", text: "Envio de 600 para [br] de [cd]" },
+    { date: "2026-12-08", type: "Diplomacia", tag: "[peace]", text: "Paz entre [br], [ml] e [gn]" },
+    { date: "2026-12-08", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br], [ni], [sv] e [am]" },
+    
+    { date: "2026-12-07", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br], [gt], [ht], [cr], [ec] e [pe]" },
+
     { date: "2026-12-06", type: "Diplomacia", tag: "[nopact]", text: "Fim de Pacto Defensivo entre [br], [bf], [ne] e [td]" },
     { date: "2026-12-06", type: "Diplomacia", tag: "[pact]", text: "Pacto Defensivo entre [br] e [hn]" },
 
