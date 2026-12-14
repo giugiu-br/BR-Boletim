@@ -1,10 +1,12 @@
 // script-war-era.js
 
+// Banco de dados de alianças
+const alliancesDatabase = {
+    meow:        { name: "MEOW", color: "var(--blue)", url: "https://app.warera.io/alliance/6a2966e8f0f195d344d5158c" }
+};
+
 const iconsDatabase = {
     
-    // Alianças
-    meow:        {name: "MEOW", color: "var(--blue)", url: "https://app.warera.io/alliance/6a2966e8f0f195d344d5158c"},    
-
     // Icons
     war:         { emoji: "🔥", color: "var(--red)" },
     peace:       { emoji: "🕊️", color: "var(--white)" },
@@ -239,6 +241,12 @@ const countriesDatabase = {
 };
 
 // Corrige a mesclagem usando os nomes corretos dos bancos globais declarados acima
+if (typeof alliances !== 'undefined') {
+    Object.assign(alliances, alliancesDatabase);
+} else {
+    window.alliances = alliancesDatabase;
+}
+
 if (typeof countries !== 'undefined') {
     Object.assign(countries, countriesDatabase);
 } else {
